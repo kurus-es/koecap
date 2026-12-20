@@ -9,9 +9,9 @@
   GitHub Pages の下書き（main の docs/ を公開する形）。
   外と通信しないページにするため、外の CSS・フォント・JS・アクセスを数える仕組み・フォームは入れない。
   ボタンとソースのリンクは releases/latest/download/<固定の名前> を指すので、版が上がってもこのページは直さなくてよい
-  先行版の段（releases/download/preview/<固定の名前>）は 0.4.1〜0.4.7 の間だけ出し、正式版 0.5.0 で外した
-  （古い先行版のボタンを残さない・2026-11-22 利用者「先行版ボタンをたしてください」。次の先行版を出すときにまた足す）
   （そのかわり Releases に固定の名前の写し KoeCap.zip・KoeCap-update.zip・KoeCap-source.zip も付ける）。
+  先行版の段は 1 つだけで、いちばん新しい先行版の Release に付けた固定の名前の写し（KoeCap-preview.zip・KoeCap-preview-update.zip）を指す。
+  先行版を出すたびに、段のリンク 3 つの版と「〇〇 以降」を直す。正式版を出すときに段を外す。版の数字は画面の字に出さない（利用者の決め）。
   更新の写しは元の版が替わっても同じ名前 KoeCap-update.zip（利用者の決め・2026-11-10）。更新の zip は元の版からの差だけなので、
   元の版が違う人が当てると古いファイルが残る。どの版から上げられるかは、ボタンの下の「〇〇 以降」と Release の説明で示す
   （0.2.x の人とは利用者が直接話すので、ボタンの下の文は元の版と合っていなくてよい）。版が上がってもこのページの先は直さない。
@@ -100,6 +100,23 @@ code {
     </a>
   </div>
   <p class="small">0.4.0 より前の版を使っている方は、先に <a href="https://github.com/kurus-es/koecap/releases/tag/v0.4.0">0.4.0 の更新の zip</a> で 0.4.0 にするか、「はじめての方」の zip を使ってください。</p>
+</section>
+
+<section>
+  <h2>ダウンロード（先行版）</h2>
+  <p class="small">新しい機能を先に試せる版です。ふだん使うなら、上の「最新の版」を使ってください。</p>
+  <div class="buttons">
+    <a class="btn sub" href="https://github.com/kurus-es/koecap/releases/download/v0.5.1/KoeCap-preview.zip">
+      <strong>はじめての方（先行版）</strong>
+      <span>先行版をダウンロード</span>
+    </a>
+    <a class="btn sub" href="https://github.com/kurus-es/koecap/releases/download/v0.5.1/KoeCap-preview-update.zip">
+      <strong>使っている方（先行版）</strong>
+      <span>先行版に更新（0.5.0 以降）</span>
+    </a>
+  </div>
+  <p class="small">0.5.0 より前の版を使っている方は、先に上の「使っている方」で最新の版にするか、「はじめての方（先行版）」の zip を使ってください。</p>
+  <p class="small">変わったことは <a href="https://github.com/kurus-es/koecap/releases/tag/v0.5.1">先行版の Release</a>、ほかの版は <a href="https://github.com/kurus-es/koecap/releases">GitHub の Releases</a> にあります。</p>
 </section>
 
 <section>
